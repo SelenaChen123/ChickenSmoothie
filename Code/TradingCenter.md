@@ -1,11 +1,10 @@
-# My Trading Center
+# Trading Center
 
-- 
-  ```
+- ```
   ▬▬▬▬▬▬▬▬ Selling 10000+ Pets At 4 For 1 C$ ▬▬▬▬▬▬▬▬
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
     [size=200][b]ImThatRogue's Trading Center[/b][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
@@ -29,12 +28,12 @@
     [size=85][url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610522#p124610522][b]Welcome[/b][/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610525#p124610525]Trading Guidelines[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610529#p124610529]What I'm Looking For[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610532#p124610532]Missing Pets[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610534#p124610534]Completed Collections[/url][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   ▬ Trading Guidelines ▬
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
     [size=200][b]Trading Guidelines[/b][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
@@ -60,12 +59,12 @@
     [size=85][url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610522#p124610522]Welcome[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610525#p124610525][b]Trading Guidelines[/b][/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610529#p124610529]What I'm Looking For[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610532#p124610532]Missing Pets[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610534#p124610534]Completed Collections[/url][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   ▬  What I'm Looking For ▬
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
     [size=200][b]What I'm Looking For[/b][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
@@ -116,9 +115,9 @@
     All Butterfly Wolves
     (32,042/∞)[/url]
 
-    [quote="snowflake ;;"]This was my friend [url=http://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=775015]Lyu's[/url], but since she's less active on cs now, she's transferred her 
-    hoard over to mine. We both collect butterfly wolves for this cause, because we both 
-    want to raise awareness and both of us have lost family members to cancer. This was her 
+    [quote="snowflake ;;"]This was my friend [url=http://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=775015]Lyu's[/url], but since she's less active on cs now, she's transferred her
+    hoard over to mine. We both collect butterfly wolves for this cause, because we both
+    want to raise awareness and both of us have lost family members to cancer. This was her
     old friend, KatiexX98's hoard. Please, if you have time, read this?<3
     [quote="KatiexX98"]I hoard Butterfly Wolves for cancer. This has no affect in real life, but potentially can raise awareness, so less people acquire the horrible disease. Even if it's donating money, spreading the word about all the cancer charities, going for screenings, or just in memory of someone who is fighting the battle, or have sadly lost, anything at all - awareness is the key.
 
@@ -133,7 +132,7 @@
     You are literally more likely to develop cancer than you are to trip whilst texting.
     (Full Video [url=https://www.youtube.com/watch?feature=player_embedded&v=lUkoF_8MxGY#!]Here[/url])
 
-    So as you can see, there are over 430,000 members on Chicken Smoothie, meaning [size=125][b]143,333[/b][/size] of us are likely to develop cancer. 
+    So as you can see, there are over 430,000 members on Chicken Smoothie, meaning [size=125][b]143,333[/b][/size] of us are likely to develop cancer.
 
     "[i]The fight against cancer is at a turning point. The cures for cancer are within our grasp.
     We have the knowledge, we have the technology, we just need the funding.[/i]"
@@ -145,12 +144,12 @@
     [size=85][url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610522#p124610522]Welcome[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610525#p124610525]Trading Guidelines[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610529#p124610529][b]What I'm Looking For[/b][/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610532#p124610532]Missing Pets[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610534#p124610534]Completed Collections[/url][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   ▬ Missing Pets ▬
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
     [size=200][b]Missing Pets[/b][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
@@ -318,12 +317,12 @@
     [size=85][url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610522#p124610522]Welcome[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610525#p124610525]Trading Guidelines[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610529#p124610529]What I'm Looking For[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610532#p124610532][b]Missing Pets[/b][/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610534#p124610534]Completed Collections[/url][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   ▬ Completed Collections ▬
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
     [size=200][b]Completed Collections[/b][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
@@ -410,12 +409,12 @@
     [size=85][url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610522#p124610522]Welcome[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610525#p124610525]Trading Guidelines[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610529#p124610529]What I'm Looking For[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610532#p124610532]Missing Pets[/url] - [url=https://www.chickensmoothie.com/Forum/viewtopic.php?p=124610534#p124610534][b]Completed Collections[/b][/url][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   ▬ For My Reference ▬
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
     [size=200]For My Reference[/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
@@ -479,7 +478,7 @@
 
     Light Speckled Rat - Medium Speckled Rat - Heavy Speckled Rat
 
-    UR Purple Horse - UR Apple - Dark Heart Rat 
+    UR Purple Horse - UR Apple - Dark Heart Rat
 
     Skeleton PPS
 
@@ -542,25 +541,25 @@
     [url=https://www.chickensmoothie.com/trades/viewtrade.php?id=80494791&userid=703939&signature=GI35yrVgtIl0xJyusxMKCw]UR Peas[/url]  - UR Fox - UR Galaxy Cat - UR Strawberry - UR Teacup - UR Squid - UR Smore - UR Kirin - UR Pumpkin - UR Flamingo[/center]
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   ▬ Reserved ▬
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
     [size=200]Reserved[/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   ▬ Now Open! ▬
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
     [size=200]Now Open![/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
 
-###### [Back To Table Of Contents](https://github.com/SelenaChen123/ChickenSmoothie/blob/main/README.md#chicken-smoothie)
+###### [Back To Table Of Contents](README.md)

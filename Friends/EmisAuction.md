@@ -1,11 +1,10 @@
 # Emi's Auction
 
-- 
-  ```
+- ```
   Welcome & General Rules
   ```
-  - 
-    ```
+
+  - ```
     [center][color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color]
 
     [img]http://goo.gl/eYozKr[/img]
@@ -31,12 +30,12 @@
     [size=85][color=#00bff3][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url] ● [url=http://www.google.com]Other Links[/url][/color][/size]
     [color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color][/center]
     ```
-- 
-  ```
+
+- ```
   Current Auction & Auction Info
   ```
-  - 
-    ```
+
+  - ```
     [center][color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color]
 
     [img]http://goo.gl/N7OI09[/img]
@@ -110,12 +109,12 @@
     [size=85][color=#00bff3][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url] ● [url=http://www.google.com]Other Links[/url][/color][/size]
     [color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color][/center]
     ```
-- 
-  ```
+
+- ```
   Past Auctions/Winners
   ```
-  - 
-    ```
+
+  - ```
     [center][color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color]
 
     [img]http://goo.gl/EXrOYO[/img]
@@ -136,12 +135,12 @@
     [size=85][color=#00bff3][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url] ● [url=http://www.google.com]Other Links[/url][/color][/size]
     [color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color][/center]
     ```
-- 
-  ```
+
+- ```
   Other Links
   ```
-  - 
-    ```
+
+  - ```
     [center][color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color]
 
     [img]http://goo.gl/ojxCBr[/img]
@@ -154,28 +153,28 @@
     [size=85][color=#00bff3][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url] ● [url=http://www.google.com]Other Links[/url][/color][/size]
     [color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color][/center]
     ```
-- 
-  ```
+
+- ```
   Reserved
   ```
-  - 
-    ```
+
+  - ```
     [center][color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color]
 
     [img]http://goo.gl/tewR8b[/img]
 
     [color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color][/center]
     ```
-- 
-  ```
+
+- ```
   Now Open!
   ```
-  - 
-    ```
+
+  - ```
     [center][color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color]
 
     [img]http://goo.gl/hzfxG2[/img]
     [color=#00aaff]▬[/color][color=#00aeff]▬[/color][color=#00b2ff]▬[/color][color=#00b5ff]▬[/color][color=#00b9ff]▬[/color][color=#00bdff]▬[/color][color=#00c1ff]▬[/color][color=#00c5ff]▬[/color][color=#00c8ff]▬[/color][color=#00ccff]▬[/color][color=#00d0ff]▬[/color][color=#00d4ff]▬[/color][color=#00d8ff]▬[/color][color=#00dbff]▬[/color][color=#00dfff]▬[/color][color=#00e3ff]▬[/color][color=#00e5fd]▬[/color][color=#00e7fb]▬[/color][color=#00e9f9]▬[/color][color=#00ebf7]▬[/color][color=#00edf5]▬[/color][color=#00eff3]▬[/color][color=#00f1f1]▬[/color][color=#00f3ef]▬[/color][color=#00f5ed]▬[/color][color=#00f7eb]▬[/color][color=#00f9e9]▬[/color][color=#00fbe7]▬[/color][color=#00fde5]▬[/color][color=#00ffe3]▬[/color][color=#0effe4]▬[/color][color=#1bffe4]▬[/color][color=#29ffe5]▬[/color][color=#36ffe6]▬[/color][color=#44ffe7]▬[/color][color=#51ffe7]▬[/color][color=#5fffe8]▬[/color][color=#6cffe9]▬[/color][color=#7affea]▬[/color][color=#87ffea]▬[/color][color=#95ffeb]▬[/color][color=#a2ffec]▬[/color][color=#b0ffed]▬[/color][color=#bdffed]▬[/color][color=#cbffee]▬[/color][color=#ccffee]▬[/color][color=#cdffed]▬[/color][color=#ceffed]▬[/color][color=#d0ffec]▬[/color][color=#d1ffec]▬[/color][color=#d2ffeb]▬[/color][color=#d3ffeb]▬[/color][color=#d4ffeb]▬[/color][color=#d5ffea]▬[/color][color=#d6ffea]▬[/color][color=#d8ffe9]▬[/color][color=#d9ffe9]▬[/color][color=#daffe8]▬[/color][color=#dbffe8]▬[/color][/center]
     ```
 
-###### [Back To Table Of Contents](https://github.com/SelenaChen123/ChickenSmoothie/blob/main/README.md#chicken-smoothie)
+###### [Back To Table Of Contents](README.md)

@@ -1,11 +1,10 @@
 # Soulless Giveaway Games
 
-- 
-  ```
+- ```
   Giveaways
   ```
-  - 
-    ```
+
+  - ```
     [left][size=200][color=#BC8CBF]║
     ║
     ║
@@ -257,12 +256,12 @@
     [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=96253702#p96253702]Giveaways[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176166#p97176166]About[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176170#p97176170]Games[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176173#p97176173]Archives[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176179#p97176179]Banners[/url][/color] [color=#BC8CBF]☯[/color]
     [size=65][color=gray]Layout made by [url=http://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=703939]ImThatRogue[/url].[/color][/size][/center]
     ```
-- 
-  ```
+
+- ```
   About
   ```
-  - 
-    ```
+
+  - ```
     [left][size=200][color=#BC8CBF]║
     ║
     ║
@@ -478,12 +477,12 @@
     [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=96253702#p96253702]Giveaways[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176166#p97176166]About[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176170#p97176170]Games[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176173#p97176173]Archives[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176179#p97176179]Banners[/url][/color] [color=#BC8CBF]☯[/color]
     [size=65][color=gray]Layout made by [url=http://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=703939]ImThatRogue[/url].[/color][/size][/center]
     ```
-- 
-  ```
+
+- ```
   Games
   ```
-  - 
-    ```
+
+  - ```
     [left][size=200][color=#BC8CBF]║
     ║
     ║
@@ -728,12 +727,12 @@
     [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=96253702#p96253702]Giveaways[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176166#p97176166]About[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176170#p97176170]Games[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176173#p97176173]Archives[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176179#p97176179]Banners[/url][/color] [color=#BC8CBF]☯[/color]
     [size=65][color=gray]Layout made by [url=http://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=703939]ImThatRogue[/url].[/color][/size][/center]
     ```
-- 
-  ```
+
+- ```
   Archives
   ```
-  - 
-    ```
+
+  - ```
     [left][size=200][color=#BC8CBF]║
     ║
     ║
@@ -955,12 +954,12 @@
     [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=96253702#p96253702]Giveaways[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176166#p97176166]About[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176170#p97176170]Games[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176173#p97176173]Archives[/url][/color] [color=#BC8CBF]☯[/color] [color=gray][url=http://www.chickensmoothie.com/Forum/viewtopic.php?p=97176179#p97176179]Banners[/url][/color] [color=#BC8CBF]☯[/color]
     [size=65][color=gray]Layout made by [url=http://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=703939]ImThatRogue[/url].[/color][/size][/center]
     ```
-- 
-  ```
+
+- ```
   Banners
   ```
-  - 
-    ```
+
+  - ```
     [left][size=200][color=#BC8CBF]║
     ║
     ║
@@ -1190,4 +1189,4 @@
     [size=65][color=gray]Layout made by [url=http://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=703939]ImThatRogue[/url].[/color][/size][/center]
     ```
 
-###### [Back To Table Of Contents](https://github.com/SelenaChen123/ChickenSmoothie/blob/main/README.md#chicken-smoothie)
+###### [Back To Table Of Contents](README.md)

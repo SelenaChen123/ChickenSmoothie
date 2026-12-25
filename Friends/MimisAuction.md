@@ -1,11 +1,10 @@
 # Mimi's Auction
 
-- 
-  ```
+- ```
   Welcome & General Rules
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
 
     [img]http://goo.gl/dLmnXy[/img]
@@ -30,12 +29,12 @@
     [size=85][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   Current Auction & Auction Info
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
 
     [img]http://goo.gl/VxnK1S[/img]
@@ -109,12 +108,12 @@
     [size=85][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   Past Auctions/Winners
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
 
     [img]http://goo.gl/AoCygQ[/img]
@@ -127,24 +126,24 @@
     [size=85][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url][/size]
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   Reserved
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
 
     [img]http://goo.gl/SX5xLf[/img]
 
     [size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size][/center]
     ```
-- 
-  ```
+
+- ```
   Now Open!
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/size]
 
     [img]http://goo.gl/4HKrWm[/img]

@@ -1,11 +1,10 @@
 # Meep's Auction
 
-- 
-  ```
+- ```
   Welcome & General Rules
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size]
 
     [img]http://txt-dynamic.static.1001fonts.net/txt/dHRmLjM2LjEwY2JjNy5UV1ZsY0NkeklFRjFZM1JwYjI0Z1NHOTFjMlUsLjAAAAAA/blzee.regular.png[/img]
@@ -24,18 +23,18 @@
     [color=darkturquoise]● Type
     ● General
     ● Rules
-    ● Here[/color] 
+    ● Here[/color]
 
     [size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size]
     [size=85][color=darkturquoise][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url] ● [url=http://www.google.com]Other Links[/url][/color][/size]
     [size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size][/center]
     ```
-- 
-  ```
+
+- ```
   Current Auction & Auction Info
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size]
 
     [img]http://txt-dynamic.static.1001fonts.net/txt/dHRmLjM2LjEwY2JjNy5RM1Z5Y21WdWRDQkJkV04wYVc5dS4wAAAAAAAA/blzee.regular.png[/img]
@@ -61,7 +60,7 @@
 
     [color=darkturquoise]● Type
     ● Autos
-    ● Here[/color] 
+    ● Here[/color]
 
     [size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size]
 
@@ -71,7 +70,7 @@
 
     [color=darkturquoise]● Type
     ● Boosters
-    ● Here[/color] 
+    ● Here[/color]
 
     [size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size]
 
@@ -103,12 +102,12 @@
     [size=85][color=darkturquoise][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url] ● [url=http://www.google.com]Other Links[/url][/color][/size]
     [size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size][/center]
     ```
-- 
-  ```
+
+- ```
   Past Auctions/Winners
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size]
 
     [img]http://txt-dynamic.static.1001fonts.net/txt/dHRmLjM2LjEwY2JjNy5VR0Z6ZENCQmRXTjBhVzl1Y3k5WGFXNXVaWEp6LjAAAAAAAAAAAAAAAAAA/blzee.regular.png[/img]
@@ -121,12 +120,12 @@
     [size=85][color=darkturquoise][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url] ● [url=http://www.google.com]Other Links[/url][/color][/size]
     [size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size][/center]
     ```
-- 
-  ```
+
+- ```
   Other Links
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size]
 
     [img]http://txt-dynamic.static.1001fonts.net/txt/dHRmLjM2LjEwY2JjNy5UM1JvWlhJZ1RHbHVhM00sLjAAAAAAAAAAAAAAAAAA/blzee.regular.png[/img]
@@ -139,24 +138,24 @@
     [size=85][color=darkturquoise][url=http://www.google.com]Welcome & General Rules[/url] ● [url=http://www.google.com]Current Auction & Auction Info[/url] ● [url=http://www.google.com]Past Auctions/Winners[/url] ● [url=http://www.google.com]Other Links[/url][/color][/size]
     [size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size][/center]
     ```
-- 
-  ```
+
+- ```
   Reserved
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size]
 
     [img]http://txt-dynamic.static.1001fonts.net/txt/dHRmLjM2LjEwY2JjNy5VbVZ6WlhKMlpXUSwuMAAAAAAAAAAAAAAAAAA,/blzee.regular.png[/img]
 
     [size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size][/center]
     ```
-- 
-  ```
+
+- ```
   Now Open!
   ```
-  - 
-    ```
+
+  - ```
     [center][size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size]
 
     [img]http://txt-dynamic.static.1001fonts.net/txt/dHRmLjM2LjEwY2JjNy5UbTkzSUU5d1pXNGguMAAAAAAAAAAAAAAAAAAA/blzee.regular.png[/img]
@@ -164,4 +163,4 @@
     [size=150][color=#9d0a0a]▬[/color][color=#a2130b]▬[/color][color=#a81b0b]▬[/color][color=#ad240c]▬[/color][color=#b22c0c]▬[/color][color=#b7350d]▬[/color][color=#bd3d0d]▬[/color][color=#c2460e]▬[/color][color=#c74e0e]▬[/color][color=#c8590e]▬[/color][color=#c9630e]▬[/color][color=#ca6e0e]▬[/color][color=#cb780f]▬[/color][color=#cc830f]▬[/color][color=#cd8d0f]▬[/color][color=#ce980f]▬[/color][color=#cfa20f]▬[/color][color=#b29a0f]▬[/color][color=#96920f]▬[/color][color=#798a0f]▬[/color][color=#5d820e]▬[/color][color=#407a0e]▬[/color][color=#24720e]▬[/color][color=#076a0e]▬[/color][color=#0b5e1b]▬[/color][color=#0f5228]▬[/color][color=#124634]▬[/color][color=#163a41]▬[/color][color=#1a2e4e]▬[/color][color=#1e225b]▬[/color][color=#211667]▬[/color][color=#250a74]▬[/color][color=#2e0a75]▬[/color][color=#370a75]▬[/color][color=#400a76]▬[/color][color=#490a76]▬[/color][color=#520977]▬[/color][color=#5b0977]▬[/color][color=#640978]▬[/color][color=#6d0978]▬[/color][/size][/center]
     ```
 
-###### [Back To Table Of Contents](https://github.com/SelenaChen123/ChickenSmoothie/blob/main/README.md#chicken-smoothie)
+###### [Back To Table Of Contents](README.md)
